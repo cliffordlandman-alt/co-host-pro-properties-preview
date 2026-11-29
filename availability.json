@@ -1,11 +1,11 @@
 {
- "updated": "29 Nov 2026, 08:10",
+ "updated": "29 Nov 2026, 08:53",
  "stats": {
-  "homes": 16,
-  "dubai": 12,
+  "homes": 15,
+  "dubai": 11,
   "south_africa": 4,
   "monthly": 5,
-  "short": 11,
+  "short": 10,
   "available_now": 5,
   "available_soon": 4,
   "airbnb_live_listings": 10,
@@ -13,7 +13,7 @@
   "airbnb_rating": 4.97,
   "airbnb_superhost": true,
   "airbnb_profile": "https://www.airbnb.ae/users/profile/1470016653640626482",
-  "airbnb_checked": "29 Nov 2026, 08:10"
+  "airbnb_checked": "29 Nov 2026, 08:53"
  },
  "reviews": [
   {
@@ -815,30 +815,6 @@
     {
      "src": "img/luxe-studio-arjan/08-building-gym",
      "alt": "Building gym"
-    }
-   ],
-   "status": "unavailable",
-   "until": null
-  },
-  {
-   "id": "downtown-luxe-retreat",
-   "group": "short",
-   "name": "Downtown Luxe Retreat",
-   "area": "Boulevard Central · Downtown Dubai",
-   "facts": [
-    "2 bedrooms",
-    "2 baths"
-   ],
-   "description": "A furnished 2-bedroom apartment at Boulevard Central in Downtown Dubai, opposite Dubai Mall.",
-   "amenities": [
-    "Downtown location",
-    "Opposite Dubai Mall",
-    "Building pool"
-   ],
-   "photos": [
-    {
-     "src": "img/blvd-central/01",
-     "alt": "Building pool and towers"
     }
    ],
    "status": "unavailable",

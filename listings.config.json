@@ -671,7 +671,8 @@
      "src": "img/blvd-central/01",
      "alt": "Building pool and towers"
     }
-   ]
+   ],
+   "hidden": true
   },
   {
    "id": "lakeside-3br",
