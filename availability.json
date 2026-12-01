@@ -1,19 +1,19 @@
 {
- "updated": "30 Nov 2026, 17:08",
+ "updated": "01 Dec 2026, 08:08",
  "stats": {
   "homes": 15,
   "dubai": 11,
   "south_africa": 4,
   "monthly": 5,
   "short": 10,
-  "available_now": 5,
-  "available_soon": 4,
+  "available_now": 6,
+  "available_soon": 3,
   "airbnb_live_listings": 10,
   "airbnb_reviews": 31,
   "airbnb_rating": 4.97,
   "airbnb_superhost": true,
   "airbnb_profile": "https://www.airbnb.ae/users/profile/1470016653640626482",
-  "airbnb_checked": "30 Nov 2026, 17:08"
+  "airbnb_checked": "01 Dec 2026, 08:08"
  },
  "reviews": [
   {
@@ -101,58 +101,52 @@
    "text": "Everything is perfect"
   },
   {
-   "name": "Matt",
-   "date": "September 2026",
-   "rating": 5,
-   "text": "Amazing as always, second time I’ve been and very happy."
-  },
-  {
-   "name": "Leila",
-   "date": "September 2026",
-   "rating": 5,
-   "text": "Cliffords place was a joy for the kids. Its spacious. Great braai area place. Quite and private. Highly recommend."
-  },
-  {
-   "name": "Sylvester",
-   "date": "September 2026",
-   "rating": 5,
-   "text": "The place was amazing, the bed was very comfortable, such a private space that offered me quality time to simple relax and reflect."
-  },
-  {
-   "name": "Gert",
-   "date": "September 2026",
-   "rating": 5,
-   "text": "I would recommend this stay anytime!"
-  },
-  {
-   "name": "Sinoyolo",
+   "name": "Hassan",
    "date": "August 2026",
    "rating": 5,
-   "text": "Had such a great stay , the house is very spacious in a quiet and safe area and definitely worth its value . Host communication was top tier !"
+   "text": "Clifford was such a great host, responsive and helpful. Would highly recommend the property. Experience was 10/10."
   },
   {
-   "name": "Sibu",
-   "date": "August 2026",
+   "name": "Yonela",
+   "date": "July 2026",
    "rating": 5,
-   "text": "I am definitely considering them for my next trip. Everything was just perfect."
+   "text": "It was perfect and the hostess is amazing"
   },
   {
-   "name": "Matt",
-   "date": "August 2026",
+   "name": "Viani",
+   "date": "July 2026",
    "rating": 5,
-   "text": "A great cozy stay, super close to everything and accessible. Would highly recommend staying here on visits to the area."
+   "text": "I had a wonderful stay with Clifford and Bonnita! The accommodation was clean, comfortable, and exactly as described."
   },
   {
-   "name": "Shoneel",
-   "date": "August 2026",
+   "name": "Yanga",
+   "date": "July 2026",
    "rating": 5,
-   "text": "Had an amazing stay.... Will definitely recommend"
+   "text": "Pleasant and friends hosts, the place is beautiful and cosy."
   },
   {
-   "name": "Ramis",
-   "date": "August 2026",
+   "name": "Nazia",
+   "date": "July 2026",
    "rating": 5,
-   "text": "Everything is perfect"
+   "text": "Really enjoyed staying here. The place was lovely, clean, and comfortable. The hosts were so friendly and sweet, and they made us feel right at home."
+  },
+  {
+   "name": "Azza",
+   "date": "July 2026",
+   "rating": 5,
+   "text": "I booked this place last minute, and Clifford was very helpful and accommodating."
+  },
+  {
+   "name": "Puneet",
+   "date": "July 2026",
+   "rating": 5,
+   "text": "I made this reservation at the very last minute, and it turned out to be one of the best stays of my trip."
+  },
+  {
+   "name": "Xolani",
+   "date": "June 2026",
+   "rating": 4,
+   "text": "Lovely cosy place value for money with a fantastic host🤗thank you!"
   },
   {
    "name": "Zimone",
@@ -847,7 +841,7 @@
     }
    ],
    "status": "from",
-   "until": "2026-12-02"
+   "until": "2026-12-03"
   },
   {
    "id": "green-lawn-house",
@@ -887,8 +881,8 @@
      "alt": "Living area"
     }
    ],
-   "status": "from",
-   "until": "2026-12-01"
+   "status": "available",
+   "until": null
   },
   {
    "id": "garden-retreat",
@@ -910,7 +904,7 @@
     }
    ],
    "status": "from",
-   "until": "2026-12-01"
+   "until": "2026-12-08"
   }
  ]
 }
