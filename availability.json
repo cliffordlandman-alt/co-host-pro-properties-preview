@@ -1,5 +1,5 @@
 {
- "updated": "05 Dec 2026, 08:07",
+ "updated": "06 Dec 2026, 08:07",
  "stats": {
   "homes": 15,
   "dubai": 11,
@@ -13,7 +13,7 @@
   "airbnb_rating": 4.97,
   "airbnb_superhost": true,
   "airbnb_profile": "https://www.airbnb.ae/users/profile/1470016653640626482",
-  "airbnb_checked": "05 Dec 2026, 08:07"
+  "airbnb_checked": "06 Dec 2026, 08:07"
  },
  "reviews": [
   {
@@ -841,7 +841,7 @@
     }
    ],
    "status": "from",
-   "until": "2026-12-07"
+   "until": "2026-12-08"
   },
   {
    "id": "green-lawn-house",
