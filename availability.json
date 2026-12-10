@@ -1,5 +1,5 @@
 {
- "updated": "09 Dec 2026, 17:06",
+ "updated": "10 Dec 2026, 08:09",
  "stats": {
   "homes": 15,
   "dubai": 11,
@@ -9,11 +9,11 @@
   "available_now": 5,
   "available_soon": 4,
   "airbnb_live_listings": 10,
-  "airbnb_reviews": 32,
+  "airbnb_reviews": 33,
   "airbnb_rating": 4.91,
   "airbnb_superhost": true,
   "airbnb_profile": "https://www.airbnb.ae/users/profile/1470016653640626482",
-  "airbnb_checked": "09 Dec 2026, 17:06"
+  "airbnb_checked": "10 Dec 2026, 08:09"
  },
  "reviews": [
   {
@@ -847,7 +847,7 @@
     }
    ],
    "status": "from",
-   "until": "2026-12-11"
+   "until": "2026-12-12"
   },
   {
    "id": "green-lawn-house",
@@ -866,7 +866,7 @@
     }
    ],
    "status": "from",
-   "until": "2026-12-10"
+   "until": "2026-12-12"
   },
   {
    "id": "grey-house",
