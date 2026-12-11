@@ -1,5 +1,5 @@
 {
- "updated": "11 Dec 2026, 08:11",
+ "updated": "11 Dec 2026, 17:09",
  "stats": {
   "homes": 15,
   "dubai": 11,
@@ -9,11 +9,11 @@
   "available_now": 5,
   "available_soon": 4,
   "airbnb_live_listings": 10,
-  "airbnb_reviews": 33,
+  "airbnb_reviews": 34,
   "airbnb_rating": 4.91,
   "airbnb_superhost": true,
   "airbnb_profile": "https://www.airbnb.ae/users/profile/1470016653640626482",
-  "airbnb_checked": "11 Dec 2026, 08:11"
+  "airbnb_checked": "11 Dec 2026, 17:09"
  },
  "reviews": [
   {
@@ -137,52 +137,52 @@
    "text": "Really enjoyed staying here. The place was lovely, clean, and comfortable. The hosts were so friendly and sweet, and they made us feel right at home."
   },
   {
-   "name": "Azza",
+   "name": "Matt",
+   "date": "August 2026",
+   "rating": 5,
+   "text": "A great cozy stay, super close to everything and accessible. Would highly recommend staying here on visits to the area."
+  },
+  {
+   "name": "Shoneel",
+   "date": "August 2026",
+   "rating": 5,
+   "text": "Had an amazing stay.... Will definitely recommend"
+  },
+  {
+   "name": "Ramis",
+   "date": "August 2026",
+   "rating": 5,
+   "text": "Everything is perfect"
+  },
+  {
+   "name": "Hassan",
+   "date": "August 2026",
+   "rating": 5,
+   "text": "Clifford was such a great host, responsive and helpful. Would highly recommend the property. Experience was 10/10."
+  },
+  {
+   "name": "Yonela",
    "date": "July 2026",
    "rating": 5,
-   "text": "I booked this place last minute, and Clifford was very helpful and accommodating."
+   "text": "It was perfect and the hostess is amazing"
   },
   {
-   "name": "Puneet",
+   "name": "Viani",
    "date": "July 2026",
    "rating": 5,
-   "text": "I made this reservation at the very last minute, and it turned out to be one of the best stays of my trip."
+   "text": "I had a wonderful stay with Clifford and Bonnita! The accommodation was clean, comfortable, and exactly as described."
   },
   {
-   "name": "Xolani",
-   "date": "June 2026",
-   "rating": 4,
-   "text": "Lovely cosy place value for money with a fantastic host🤗thank you!"
-  },
-  {
-   "name": "Zimone",
-   "date": "June 2026",
+   "name": "Yanga",
+   "date": "July 2026",
    "rating": 5,
-   "text": "Thanks Clifford and Bonnita we enjoyed our stay!"
+   "text": "Pleasant and friends hosts, the place is beautiful and cosy."
   },
   {
-   "name": "Catherine",
-   "date": "June 2026",
+   "name": "Nazia",
+   "date": "July 2026",
    "rating": 5,
-   "text": "We were only there for one night, but it was comfortable, clean, quiet and everything that we needed."
-  },
-  {
-   "name": "Jared",
-   "date": "June 2026",
-   "rating": 5,
-   "text": "It was a Safe,Cozy,peace and quiet place to getaway. Ideal for a quick getaway or a place to work. Hosts are very friendly, kind and helpful."
-  },
-  {
-   "name": "John",
-   "date": "June 2026",
-   "rating": 5,
-   "text": "This is the perfect place for couples or singles. Great value for money, great host, and quiet neighborhood. I'll definitely stay again."
-  },
-  {
-   "name": "Chadd",
-   "date": "June 2026",
-   "rating": 5,
-   "text": "Our stay was absolutely amazing, peaceful and quiet,the place was nice and neat."
+   "text": "Really enjoyed staying here. The place was lovely, clean, and comfortable. The hosts were so friendly and sweet, and they made us feel right at home."
   }
  ],
  "units": [
