@@ -1,5 +1,5 @@
 {
- "updated": "12 Dec 2026, 08:05",
+ "updated": "13 Dec 2026, 08:03",
  "stats": {
   "homes": 15,
   "dubai": 11,
@@ -13,7 +13,7 @@
   "airbnb_rating": 4.91,
   "airbnb_superhost": true,
   "airbnb_profile": "https://www.airbnb.ae/users/profile/1470016653640626482",
-  "airbnb_checked": "12 Dec 2026, 08:05"
+  "airbnb_checked": "13 Dec 2026, 08:03"
  },
  "reviews": [
   {
@@ -887,8 +887,8 @@
      "alt": "Living area"
     }
    ],
-   "status": "available",
-   "until": null
+   "status": "from",
+   "until": "2026-12-20"
   },
   {
    "id": "garden-retreat",
@@ -909,8 +909,8 @@
      "alt": "Patio with fire pit"
     }
    ],
-   "status": "from",
-   "until": "2026-12-13"
+   "status": "available",
+   "until": null
   }
  ]
 }
