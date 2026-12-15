@@ -5,7 +5,7 @@ s = re.sub(r'<!--AUD-->.*?<!--/AUD-->', '', s, flags=re.S)
 s = re.sub(r'<!--AUDP-->.*?<!--/AUDP-->', '', s, flags=re.S)
 s = s.replace('<!--PAGE-CONFIG-->', '<script>window.COHOST_BASE="../";window.COHOST_ONLY_AVAILABLE=true;</script>')
 s = s.replace('<script src="site-config.js"></script>', '<script src="../site-config.js"></script>')
-s = s.replace('<title>Properties | Clifford The Co Host</title>', '<title>Available Now | Clifford The Co Host</title>')
+s = s.replace('<title>Properties | The Co-Host</title>', '<title>Available Now | The Co-Host</title>')
 s = s.replace('<h1>Our Properties. <em>Ready When You Are.</em></h1>', '<h1>Available Now. <em>Ready When You Are.</em></h1>')
 s = re.sub(r'(<section class="hero">.*?<p>).*?(</p>)',
            r"\1Furnished homes that are free now or coming free soon, in Dubai and South Africa. This list updates automatically. Message me on WhatsApp about any home.\2", s, count=1, flags=re.S)
