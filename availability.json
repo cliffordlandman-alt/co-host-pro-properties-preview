@@ -1,19 +1,19 @@
 {
- "updated": "15 Dec 2026, 08:07",
+ "updated": "16 Dec 2026, 08:05",
  "stats": {
   "homes": 15,
   "dubai": 11,
   "south_africa": 4,
   "monthly": 5,
   "short": 10,
-  "available_now": 6,
-  "available_soon": 3,
+  "available_now": 5,
+  "available_soon": 4,
   "airbnb_live_listings": 10,
   "airbnb_reviews": 34,
   "airbnb_rating": 4.91,
   "airbnb_superhost": true,
   "airbnb_profile": "https://www.airbnb.ae/users/profile/1470016653640626482",
-  "airbnb_checked": "15 Dec 2026, 08:07"
+  "airbnb_checked": "16 Dec 2026, 08:05"
  },
  "reviews": [
   {
@@ -909,8 +909,8 @@
      "alt": "Patio with fire pit"
     }
    ],
-   "status": "available",
-   "until": null
+   "status": "from",
+   "until": "2026-12-19"
   }
  ]
 }
