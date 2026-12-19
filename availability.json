@@ -1,5 +1,5 @@
 {
- "updated": "18 Dec 2026, 17:10",
+ "updated": "19 Dec 2026, 08:09",
  "stats": {
   "homes": 15,
   "dubai": 11,
@@ -13,7 +13,7 @@
   "airbnb_rating": 4.91,
   "airbnb_superhost": true,
   "airbnb_profile": "https://www.airbnb.ae/users/profile/1470016653640626482",
-  "airbnb_checked": "18 Dec 2026, 17:10"
+  "airbnb_checked": "19 Dec 2026, 08:09"
  },
  "reviews": [
   {
@@ -137,7 +137,7 @@
    "text": "Really enjoyed staying here. The place was lovely, clean, and comfortable. The hosts were so friendly and sweet, and they made us feel right at home."
   },
   {
-   "name": "Clifford",
+   "name": "Azza",
    "date": "July 2026",
    "rating": 5,
    "text": "I booked this place last minute, and Clifford was very helpful and accommodating."
@@ -910,7 +910,7 @@
     }
    ],
    "status": "from",
-   "until": "2026-12-19"
+   "until": "2026-12-24"
   }
  ]
 }
