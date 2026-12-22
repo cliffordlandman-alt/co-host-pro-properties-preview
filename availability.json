@@ -1,5 +1,5 @@
 {
- "updated": "21 Dec 2026, 08:02",
+ "updated": "22 Dec 2026, 08:08",
  "stats": {
   "homes": 15,
   "dubai": 11,
@@ -13,7 +13,7 @@
   "airbnb_rating": 4.91,
   "airbnb_superhost": true,
   "airbnb_profile": "https://www.airbnb.ae/users/profile/1470016653640626482",
-  "airbnb_checked": "21 Dec 2026, 08:02"
+  "airbnb_checked": "22 Dec 2026, 08:08"
  },
  "reviews": [
   {
@@ -511,7 +511,7 @@
     }
    ],
    "status": "from",
-   "until": "2027-01-19"
+   "until": "2027-01-18"
   },
   {
    "id": "serenity-by-the-sea",
