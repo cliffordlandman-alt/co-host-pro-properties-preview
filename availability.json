@@ -1,19 +1,19 @@
 {
- "updated": "22 Dec 2026, 08:08",
+ "updated": "23 Dec 2026, 08:08",
  "stats": {
   "homes": 15,
   "dubai": 11,
   "south_africa": 4,
   "monthly": 5,
   "short": 10,
-  "available_now": 4,
-  "available_soon": 5,
+  "available_now": 6,
+  "available_soon": 3,
   "airbnb_live_listings": 10,
   "airbnb_reviews": 34,
   "airbnb_rating": 4.91,
   "airbnb_superhost": true,
   "airbnb_profile": "https://www.airbnb.ae/users/profile/1470016653640626482",
-  "airbnb_checked": "22 Dec 2026, 08:08"
+  "airbnb_checked": "23 Dec 2026, 08:08"
  },
  "reviews": [
   {
@@ -865,8 +865,8 @@
      "alt": "Living room"
     }
    ],
-   "status": "from",
-   "until": "2026-12-23"
+   "status": "available",
+   "until": null
   },
   {
    "id": "grey-house",
@@ -887,8 +887,8 @@
      "alt": "Living area"
     }
    ],
-   "status": "from",
-   "until": "2026-12-23"
+   "status": "available",
+   "until": null
   },
   {
    "id": "garden-retreat",
