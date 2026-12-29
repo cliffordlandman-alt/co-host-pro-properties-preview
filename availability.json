@@ -1,19 +1,19 @@
 {
- "updated": "28 Dec 2026, 15:14",
+ "updated": "29 Dec 2026, 08:04",
  "stats": {
   "homes": 15,
   "dubai": 11,
   "south_africa": 4,
   "monthly": 5,
   "short": 10,
-  "available_now": 5,
-  "available_soon": 4,
+  "available_now": 4,
+  "available_soon": 5,
   "airbnb_live_listings": 10,
   "airbnb_reviews": 35,
   "airbnb_rating": 4.91,
   "airbnb_superhost": true,
   "airbnb_profile": "https://www.airbnb.ae/users/profile/1470016653640626482",
-  "airbnb_checked": "28 Dec 2026, 15:14"
+  "airbnb_checked": "29 Dec 2026, 08:04"
  },
  "reviews": [
   {
@@ -887,8 +887,8 @@
      "alt": "Living area"
     }
    ],
-   "status": "available",
-   "until": null
+   "status": "from",
+   "until": "2026-12-31"
   },
   {
    "id": "garden-retreat",
