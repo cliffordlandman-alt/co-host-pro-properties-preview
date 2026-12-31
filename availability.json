@@ -1,5 +1,5 @@
 {
- "updated": "31 Dec 2026, 08:08",
+ "updated": "31 Dec 2026, 17:06",
  "stats": {
   "homes": 15,
   "dubai": 11,
@@ -13,7 +13,7 @@
   "airbnb_rating": 4.91,
   "airbnb_superhost": true,
   "airbnb_profile": "https://www.airbnb.ae/users/profile/1470016653640626482",
-  "airbnb_checked": "31 Dec 2026, 08:08"
+  "airbnb_checked": "31 Dec 2026, 17:06"
  },
  "reviews": [
   {
@@ -888,7 +888,7 @@
     }
    ],
    "status": "from",
-   "until": "2027-01-30"
+   "until": "2027-01-31"
   },
   {
    "id": "garden-retreat",
