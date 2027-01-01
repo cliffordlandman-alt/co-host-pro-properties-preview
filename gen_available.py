@@ -13,6 +13,7 @@ s = s.replace('<button data-f="available">Available now</button>', '<button data
 s = s.replace('<a class="on hide" href="#">Properties</a>', '<a class="hide" href="../">All properties</a><a class="on hide" href="#">Available</a>')
 s = s.replace('<a href="https://co-host.pro/home">co-host.pro</a></footer>',
               '<a href="../">All properties</a><a href="https://co-host.pro/home">co-host.pro</a><br><br>Powered by LaunchRiot</footer>')
+s = s.replace('<a href="privacy/" data-privacy-link>Privacy</a>', '<a href="../privacy/" data-privacy-link>Privacy</a>')
 os.makedirs('available', exist_ok=True)
 open('available/index.html', 'w').write(s)
 print('available/index.html written')
